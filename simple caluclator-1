@@ -1,0 +1,49 @@
+import math
+print("Simple caluclator")
+print("The available operations are")
+print(" +  -  *  /\n ^  nPr  nCr")
+def sum(a,b):
+    return a+b
+def diff(a,b):
+    return a-b
+def mul(a,b):
+    return a*b
+def div(a,b):
+    return a//b
+def powe(a,b):
+    return pow(a,b)
+def npr(a,b):
+    di=a-b
+    su=math.factorial(a)
+    su2=math.factorial(di)
+    s1=su//su2
+    return s1
+def ncr(a,b):
+    di=a-b
+    su=math.factorial(a)
+    su1=math.factorial(b)
+    su2=math.factorial(di)
+    s1=su//(su1*su2)
+    return s1
+while True:
+    n=int(input())
+    s=input()
+    if s=="exit":
+        break
+    m=int(input())
+    if s=='+':
+        ans=sum(n,m)
+    elif s=='-':
+        ans=diff(n,m)
+    elif s=='*':
+        ans=mul(n,m)
+    elif s=='/':
+        ans=div(n,m)
+    elif s=='^':
+        ans=powe(n,m)
+    elif s=='C' or s=='c':
+        ans=ncr(n,m)
+    elif s=='P' or s=='p':
+        ans=npr(n,m)
+    print(n,"",s,"",m,"","=",ans)
+    
