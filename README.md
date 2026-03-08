@@ -6,3 +6,6 @@ number 1 enter
 symbol(like+ +,-,*)enter 
 number 2 enter 
 The output will be printed
+The operations available will be displayed at first 
+The caluclations will run until the user presses exit instead of the symbol
+
